@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1766091972 source:/home/mostafa/Desktop/data structure/labs/lab1/LinkedList.cpp
+	"LinkedList.h"
+	<iostream>
+
+1766091972 /home/mostafa/Desktop/data structure/labs/lab1/LinkedList.h
+
+1767165340 source:/home/mostafa/Desktop/data structure/labs/lab1/main.cpp
+	<iostream>
+	"LinkedList.h"
+
